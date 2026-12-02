@@ -32,3 +32,10 @@ This project analyzes employee data using Python, Pandas, NumPy and Jupyter Note
 - NumPy
 - Jupyter Notebook
 - Git and GitHub
+
+## Analysis Steps
+1. Load employee data using Pandas.
+2. Check missing values and dataset shape.
+3. Filter employees from Chennai.
+4. Calculate department-wise employee counts.
+5. Calculate salary statistics and export reports.
